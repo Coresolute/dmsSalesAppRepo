@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_type">com.thutech.dmssalesapp.login</string>
+	<string name="app_name">DmsSalesApp</string>
+	<string name="app_package">com.thutech.dmssalesapp</string>
+</resources>

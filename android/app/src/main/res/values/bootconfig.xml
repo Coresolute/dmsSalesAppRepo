@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <string name="remoteAccessConsumerKey">3MVG9GBhY6wQjl2uZxgrYbds2JY_orsNGzqwMHjidkz08Kwb5iiiK.5Jl9r6TCOkcamASC0f4RRk4y4x7E0d6</string>
+    <string name="oauthRedirectURI">testSalesApp:///mobilesdk/detect/oauth/done</string>
+    <string-array name="oauthScopes">
+        <item>api</item>
+		<item>web</item>
+        <item>refresh_token</item>
+        <item>offline_access</item>
+    </string-array>
+</resources>
