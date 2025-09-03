@@ -1,0 +1,7 @@
+{
+  "remoteAccessConsumerKey": "3MVG9GBhY6wQjl2uZxgrYbds2JY_orsNGzqwMHjidkz08Kwb5iiiK.5Jl9r6TCOkcamASC0f4RRk4y4x7E0d6",
+  "oauthRedirectURI": "testSalesApp://mobilesdk/detect/oauth/done",
+  "oauthScopes": ["api", "refresh_token", "offline_access"],
+  "isLocal": false,
+  "appName": "DmsSalesApp"
+}

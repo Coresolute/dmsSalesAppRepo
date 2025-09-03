@@ -77,6 +77,12 @@ public class MainApplication extends Application implements ReactApplication {
 		SoLoader.init(this, /* native exopackage */ false);
 		SalesforceReactSDKManager.initReactNative(getApplicationContext(), MainActivity.class);
 
+		// Disable sample apps like RestExplorer
+		SalesforceReactSDKManager.getInstance().setIsDevSupportEnabled(false);
+
+		// Ensure YOUR React app is loaded after login
+		SalesforceReactSDKManager.getInstance().setMainActivityClass(MainActivity.class);
+
 		/*
          * Uncomment the following line to enable IDP login flow. This will allow the user to
          * either authenticate using the current app or use a designated IDP app for login.
